@@ -1,0 +1,41 @@
+# Laravel specific
+/vendor
+/node_modules
+/public/storage
+/public/hot
+/public/build
+/storage/*.key
+/storage/framework/*
+/storage/logs/*
+/bootstrap/cache/*
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# IDE / OS
+.idea
+.vscode
+.fleet
+.zed
+.DS_Store
+Thumbs.db
+
+# PHPUnit / testing
+.phpunit.result.cache
+.phpactor.json
+/.phpunit.cache
+
+# Homestead / Vagrant
+Homestead.yaml
+Homestead.json
+
+# Composer / Auth
+auth.json
+
+# Backup files
+*.log
+*.bak
+*.backup
+*.swp
